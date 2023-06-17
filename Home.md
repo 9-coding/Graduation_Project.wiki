@@ -341,11 +341,10 @@ ex)
 </div>
 </details>
 
-# 회의
+<details>
+<summary><h1> 📝 메모 </h1></summary>
+<div markdown="1">       
 
-    
-
-# 📝 메모
 
 비전 - 인식(Recognition), 트래킹(Tracking), 감지(Detection), 분류(Classification) 
 
@@ -400,9 +399,15 @@ ex)
     베타 테스트 - 24년 3~5월
     
     MVP - 5월 ~ 6월 중순
-    
 
-# 📒 졸업작품 예시
+</div>
+</details>
+
+
+<details>
+<summary><h1> 📒 졸업작품 예시 </h1></summary>
+<div markdown="1">       
+
 
 무당이 위치 서비스 - 졸업작품1
 
@@ -439,6 +444,10 @@ https://youtu.be/e2WEEQ-wIus
 ## 데이터셋
 
 [[DeepFashion 분석.docx](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a04dfdfe-8326-42dc-9dc2-ac3f8fe9a4fc/DeepFashion_%E1%84%87%E1%85%AE%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8.docx)](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a04dfdfe-8326-42dc-9dc2-ac3f8fe9a4fc/DeepFashion_%E1%84%87%E1%85%AE%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8.docx)
+
+
+</div>
+</details>
 
 # 🔍 참고
 
