@@ -4,7 +4,7 @@
 
 |이름|학번|이메일|관심분야|
 |---|---|---|---|
-|김민규|20200000|-----|데이터|
+|김민규|202035507|mkkim01@gachon.ac.kr|데이터|
 |구도연|202135705|kdy1021@gachon.ac.kr|데이터/통계|
 |김민선|202135726|minseon9286@naver.com|카메라 인식 / 프론트엔드|
 |심서현|202135791|angelsh0805@gachon.ac.kr|백엔드|
@@ -602,6 +602,8 @@ https://ko.shaip.com/blog/22-open-source-image-data-for-computer-vision/
   * Features: 13 kinds of annotations, including categories, styles, boundaries, and masks per pixel
   * https://github.com/switchablenorms/DeepFashion2 
 
+<br><br>
+
 2. UTZappos50K
 <img width="806" alt="image" src="https://github.com/9-coding/Graduation_Project/assets/127665166/d5ed3d71-f24f-465c-b937-0d5c9a38b8d3">
   * UT Zappos50K (UT-Zap50K) is a large shoe dataset consisting of 50,025 catalog images collected from Zappos.com. 
@@ -609,7 +611,7 @@ https://ko.shaip.com/blog/22-open-source-image-data-for-computer-vision/
   * The shoes are centered on a white background and pictured in the same orientation for convenient analysis.
   * https://vision.cs.utexas.edu/projects/finegrained/utzap50k/
 
-
+<br><br>
 3. Clothing Co-Parsing Dataset
 <img width="795" alt="image" src="https://github.com/9-coding/Graduation_Project/assets/127665166/887e1fd3-24c1-469b-ad6e-d32107eab55b">
 59 classes of 2098 photos with high resolution
@@ -617,8 +619,15 @@ https://ko.shaip.com/blog/22-open-source-image-data-for-computer-vision/
 Classify as and represent the class with a specific RGB value assigned to each class.
 
 https://www.kaggle.com/datasets/balraj98/clothing-coparsing-dataset
+<br><br>
 
+# References
+<img width="570" alt="image" src="https://github.com/9-coding/Graduation_Project/assets/127665166/a051fa60-6cc5-4e52-9ff3-b37fa1b175c0">
+<img width="604" alt="image" src="https://github.com/9-coding/Graduation_Project/assets/127665166/e7518a4e-ccd5-4e3a-810a-450bb0b31b12">
+<img width="668" alt="image" src="https://github.com/9-coding/Graduation_Project/assets/127665166/849a83b3-9fce-4af3-921f-6a8e88c6c854">
 
+---
 ## Schedule
 <img width="875" alt="image" src="https://github.com/9-coding/Graduation_Project/assets/127665166/2851e640-700e-4364-b59a-c901c5efe453">
+
 
