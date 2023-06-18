@@ -492,6 +492,7 @@ https://youtu.be/e2WEEQ-wIus
 <summary><h1> 🔍 참고 </h1)</summary>
 <div markdown="1">       
 
+
 ## 린스타트업
 <details>
 <summary> 정의 </summary>
