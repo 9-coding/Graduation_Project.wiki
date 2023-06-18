@@ -502,9 +502,7 @@ https://youtu.be/QJsIhGM2SKA
 
 https://youtu.be/e2WEEQ-wIus
 
-## 데이터셋
-
-[[DeepFashion 분석.docx](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a04dfdfe-8326-42dc-9dc2-ac3f8fe9a4fc/DeepFashion_%E1%84%87%E1%85%AE%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8.docx)](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a04dfdfe-8326-42dc-9dc2-ac3f8fe9a4fc/DeepFashion_%E1%84%87%E1%85%AE%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8.docx)
+데이터셋
 
 
 </div>
@@ -586,4 +584,37 @@ https://ko.shaip.com/blog/22-open-source-image-data-for-computer-vision/
 
 </div>
 </details>
+
+
+---
+
+## Dataset
+
+1. Deep Fashion 1 & 2
+<img width="575" alt="image" src="https://github.com/9-coding/Graduation_Project/assets/127665166/691b264b-c912-4fb8-b5db-4ba8917f3fed">
+<img width="450" alt="image" src="https://github.com/9-coding/Graduation_Project/assets/127665166/9aca810a-ede4-4b83-bb88-992fa9070786">
+
+- Deep Fashion 1
+  * For purposes such as Clothes Detection, Cloths Recognition, and Image Retrival. 
+  * Large scale with a total of 800,000 imagesFashion Clothing Dataset.
+  * https://mmlab.ie.cuhk.edu.hk/projects/DeepFashion.html
+
+- Deep Fashion 2
+  * Images: 491,000
+  * Features: 13 kinds of annotations, including categories, styles, boundaries, and masks per pixel
+  * https://github.com/switchablenorms/DeepFashion2 
+
+3. Clothing Co-Parsing Dataset
+<img width="795" alt="image" src="https://github.com/9-coding/Graduation_Project/assets/127665166/887e1fd3-24c1-469b-ad6e-d32107eab55b">
+59 classes of 2098 photos with high resolution
+['null', 'accessories', 'bag', 'belt', 'blazer', 'blouse', 'bodysuit', 'boots', 'bra', 'bracelet', 'cape', 'cardigan', 'clogs', 'coat', 'dress', 'earrings', 'flats', 'glasses', 'gloves', 'hair', 'hat', 'heels', 'hoodie', 'intimate', 'jacket', 'jeans', 'jumper', 'leggings', 'loafers', 'necklace', 'panties', 'pants', 'pumps', 'purse', 'ring', 'romper', 'sandals', 'scarf', 'shirt', 'shoes', 'shorts', 'skin', 'skirt', 'sneakers', 'socks', 'stockings', 'suit', 'sunglasses', 'sweater', 'sweatshirt', 'swimwear', 't-shirt', 'tie', 'tights', 'top', 'vest', 'wallet', 'watch', 'wedges’]
+Classify as and represent the class with a specific RGB value assigned to each class.
+
+
+
+https://www.kaggle.com/datasets/balraj98/clothing-coparsing-dataset
+
+
+## Schedule
+<img width="875" alt="image" src="https://github.com/9-coding/Graduation_Project/assets/127665166/2851e640-700e-4364-b59a-c901c5efe453">
 
