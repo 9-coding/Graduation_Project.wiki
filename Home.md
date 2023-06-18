@@ -485,7 +485,16 @@ https://youtu.be/e2WEEQ-wIus
 </div>
 </details>
 
-# 🔍 참고
+
+
+
+<details>
+<summary><h1> 🔍 참고 </h1)</summary>
+<div markdown="1">       
+
+
+</div>
+</details>
 
 https://ko.shaip.com/blog/22-open-source-image-data-for-computer-vision/
 
