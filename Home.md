@@ -142,6 +142,34 @@
 <summary><h1> 📋 회의 </h1></summary>
 <div markdown="1">       
 <details>
+
+<details>
+<summary> 0329 (교수님) </summary>
+<div markdown="1">       
+
+18개 중에서 어떤 프로젝트를 하고 싶은지 각자의 진로와 직군 등을 고려해서 결정
+
+프로젝트의 범위나 우선순위 정하기
+
+MVP가 있을지 minimum viable products
+
+정말 사용할지 가설 세우고
+
+검정하기 위해서 어떤 mvp가 있을지
+
+언제든지 바뀔 수 있다.
+
+4/10 10시 반
+
+ppt 제작
+
+범위
+
+</div>
+</details>
+
+
+
 <summary> 0412(교수님) </summary>
 <div markdown="1">       
 
@@ -548,23 +576,7 @@ https://ko.shaip.com/blog/22-open-source-image-data-for-computer-vision/
 
 [[http://www.ideaboom.net/project/project/view?seq=595&search_keyword=혼잡도&data_seq[]=1&data_seq[]=5&order=reg](http://www.ideaboom.net/project/project/view?seq=595&search_keyword=%ED%98%BC%EC%9E%A1%EB%8F%84&data_seq%5B%5D=1&data_seq%5B%5D=5&order=reg)](http://www.ideaboom.net/project/project/view?seq=595&search_keyword=%ED%98%BC%EC%9E%A1%EB%8F%84&data_seq%5B%5D=1&data_seq%5B%5D=5&order=reg)
 
-18개 중에서 어떤 프로젝트를 하고 싶은지 각자의 진로와 직군 등을 고려해서 결정
 
-프로젝트의 범위나 우선순위 정하기
-
-MVP가 있을지 minimum viable products
-
-정말 사용할지 가설 세우고
-
-검정하기 위해서 어떤 mvp가 있을지
-
-언제든지 바뀔 수 있다.
-
-4/10 10시 반
-
-ppt 제작
-
-범위
 
 아래 기능을 구현할 수 있는 앱 제작
 
