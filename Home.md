@@ -604,13 +604,19 @@ https://ko.shaip.com/blog/22-open-source-image-data-for-computer-vision/
   * Features: 13 kinds of annotations, including categories, styles, boundaries, and masks per pixel
   * https://github.com/switchablenorms/DeepFashion2 
 
+2. UTZappos50K
+<img width="806" alt="image" src="https://github.com/9-coding/Graduation_Project/assets/127665166/d5ed3d71-f24f-465c-b937-0d5c9a38b8d3">
+  * UT Zappos50K (UT-Zap50K) is a large shoe dataset consisting of 50,025 catalog images collected from Zappos.com. 
+  * The images are divided into 4 major categories — shoes, sandals, slippers, and boots — followed by functional types and individual brands. 
+  * The shoes are centered on a white background and pictured in the same orientation for convenient analysis.
+  * https://vision.cs.utexas.edu/projects/finegrained/utzap50k/
+
+
 3. Clothing Co-Parsing Dataset
 <img width="795" alt="image" src="https://github.com/9-coding/Graduation_Project/assets/127665166/887e1fd3-24c1-469b-ad6e-d32107eab55b">
 59 classes of 2098 photos with high resolution
 ['null', 'accessories', 'bag', 'belt', 'blazer', 'blouse', 'bodysuit', 'boots', 'bra', 'bracelet', 'cape', 'cardigan', 'clogs', 'coat', 'dress', 'earrings', 'flats', 'glasses', 'gloves', 'hair', 'hat', 'heels', 'hoodie', 'intimate', 'jacket', 'jeans', 'jumper', 'leggings', 'loafers', 'necklace', 'panties', 'pants', 'pumps', 'purse', 'ring', 'romper', 'sandals', 'scarf', 'shirt', 'shoes', 'shorts', 'skin', 'skirt', 'sneakers', 'socks', 'stockings', 'suit', 'sunglasses', 'sweater', 'sweatshirt', 'swimwear', 't-shirt', 'tie', 'tights', 'top', 'vest', 'wallet', 'watch', 'wedges’]
 Classify as and represent the class with a specific RGB value assigned to each class.
-
-
 
 https://www.kaggle.com/datasets/balraj98/clothing-coparsing-dataset
 
