@@ -606,10 +606,10 @@ https://ko.shaip.com/blog/22-open-source-image-data-for-computer-vision/
 
 2. UTZappos50K
 <img width="806" alt="image" src="https://github.com/9-coding/Graduation_Project/assets/127665166/d5ed3d71-f24f-465c-b937-0d5c9a38b8d3">
-  * UT Zappos50K (UT-Zap50K) is a large shoe dataset consisting of 50,025 catalog images collected from Zappos.com. 
-  * The images are divided into 4 major categories — shoes, sandals, slippers, and boots — followed by functional types and individual brands. 
-  * The shoes are centered on a white background and pictured in the same orientation for convenient analysis.
-  * https://vision.cs.utexas.edu/projects/finegrained/utzap50k/
+  - UT Zappos50K (UT-Zap50K) is a large shoe dataset consisting of 50,025 catalog images collected from Zappos.com. 
+  - The images are divided into 4 major categories — shoes, sandals, slippers, and boots — followed by functional types and individual brands. 
+  - The shoes are centered on a white background and pictured in the same orientation for convenient analysis.
+  - https://vision.cs.utexas.edu/projects/finegrained/utzap50k/
 
 <br><br>
 3. Clothing Co-Parsing Dataset
