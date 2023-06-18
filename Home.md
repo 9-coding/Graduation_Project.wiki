@@ -514,7 +514,7 @@ https://youtu.be/e2WEEQ-wIus
 
 
 <details>
-<summary><h1> 🔍 참고 </h1)</summary>
+<summary><h1> 🔍 참고 </h1></summary>
 <div markdown="1">       
 
 <details>
@@ -582,7 +582,7 @@ https://ko.shaip.com/blog/22-open-source-image-data-for-computer-vision/
 4. 과거의 비슷한 날씨에 입었던 옷 추천하기
 5. 거울로 전신 사진을 찍으면 어떤 옷인지 분류하여 기록하기
 6. 어땠는지 평가 기능 - 위치 정보 이용해 집에 돌아오면 알림
-7. +  쇼핑몰과 연동 (optional)
+7. 쇼핑몰과 연동 (optional)
 
 </div>
 </details>
